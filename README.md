@@ -7,12 +7,14 @@
 I build products end to end, from the first line of code to a running server.
 I work with AI coding agents every day: I plan the task, let the agent help write the code, then review, debug and test the result myself.
 
-## 🛠 Tech
+## 🛠 Tech I've worked with
+
+Junior level: I've used all of these in my own projects and I keep learning. My main language is Python.
 
 **Languages:** Python · TypeScript · JavaScript · SQL · Bash · GDScript
 **Web:** Next.js · React · Express · Prisma · HTML/CSS
 **Databases:** PostgreSQL · MySQL · SQLite
-**DevOps:** Linux · Docker / Compose · GitHub Actions · AWS EC2 · Terraform · Nginx · Kubernetes (basics) · Prometheus · Grafana
+**DevOps:** Linux · Docker / Compose · GitHub Actions · AWS EC2 · Terraform · Nginx · Kubernetes · Prometheus · Grafana
 **Testing:** pytest · Vitest · manual QA
 
 ## 🚀 Projects
