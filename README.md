@@ -6,6 +6,7 @@
 
 I build things end to end: write the code, test it, put it in Docker and deploy it.
 I work with AI coding agents every day and check everything they write.
+Most recently I worked as a QA engineer on a web product (Oct – Dec 2026): 84 bug and improvement reports in 2 months, 54 accepted for fixing.
 
 ## 🛠 Tech I've worked with
 
