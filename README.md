@@ -7,8 +7,6 @@
 I build products end to end, from the first line of code to a running server.
 I work with AI coding agents every day: I plan the task, let the agent help write the code, then review, debug and test the result myself.
 
-Right now I work at **Greeting Place**, where I develop features, test releases and deploy to AWS.
-
 ## 🛠 Tech
 
 **Languages:** Python · TypeScript · JavaScript · SQL · Bash · GDScript
