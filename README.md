@@ -6,7 +6,7 @@
 
 I build products, from code and tests to deployment. My projects are used by my friends.
 I work with AI coding agents every day and check everything they write.
-Most recently I worked as a developer and QA engineer on a web product (Oct – Dec 2026): 84 bug and improvement reports in 2 months, 54 accepted for fixing, plus a landing page in React and TypeScript.
+Most recently I worked as a developer and QA engineer on a web product (Oct – Dec 2026): 84 bug and improvement reports, 54 accepted for fixing, plus a landing page in React and TypeScript.
 
 ## 🛠 Tech I've worked with
 
